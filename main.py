@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Steam clams 8 min in sake and kombu water, whisk shio tare and yuzu "
-    "zest into 350ml hot liquor, add 90-sec alkaline noodles, clams, "
-    "wakame, scallions: clams season their own broth."
+    "Steam clams 8 min in sake, ginger and kombu water, whisk 1 tsp shio "
+    "tare and yuzu zest into 350ml hot liquor, add 90-sec alkaline noodles, "
+    "clams, wakame, scallions, nori: clams season their own broth."
 )
 
 
